@@ -1,20 +1,15 @@
 # AA Mac Recorder website
 
-A static landing page intended for GitHub Pages. It has no third-party runtime dependencies. Google Fonts are an optional visual enhancement; system font fallbacks are included.
+Static landing page source for the public [AA Macorder repository](https://github.com/aleexxflrr-cmd/AAMacorder). The site is published with GitHub Pages from the `main` branch at the repository root.
 
-## Configure purchase links
+## Configure PayPal links
 
-Edit `site-config.js` and set the real URLs for the checkout methods you support:
+Set `monthlyPayPalUrl` and `lifetimePayPalUrl` in `site-config.js` to real checkout URLs. Empty values keep the buttons disabled. Never put PayPal credentials, bot tokens, or API secrets in this public repository.
 
-- `monthlyPayPalUrl`
-- `lifetimePayPalUrl`
+A checkout link by itself does not issue a license. Payment confirmation must reach a trusted backend before a license is created. The current license API does not expire monthly keys and has no payment webhook, so monthly sales must remain closed until recurring billing, expiry, cancellations, refunds, and license delivery are implemented server-side. Licenses bind to one Mac.
 
-Unset URLs keep their buttons disabled. Never put PayPal credentials, bot tokens, or API secrets in this public site. A public URL alone does not grant a license: payment confirmation needs to reach a trusted backend, which then issues a license.
+Anime Adventures is a Roblox experience. Roblox's [Community Standards](https://about.roblox.com/community-standards) prohibit using off-platform products to sell in-experience items or enhancements unless authorized by Roblox. This site does not exchange AA Mac Recorder licenses for gamepasses, Robux, or units.
 
-Monthly pricing is displayed as `$4 / month`, but this project’s current license API does not expire monthly keys and has no payment webhook. Do not enable a monthly checkout until recurring billing, expiry, cancellations, refunds, and license delivery have been implemented server-side. The current licenses bind to one Mac.
+## GitHub Pages
 
-Anime Adventures is a Roblox experience. Roblox's Creator Terms/Community Standards prohibit using off-platform products to sell in-experience items or enhancements unless authorized by Roblox. The site keeps that option unavailable and does not exchange an AA Mac Recorder license for gamepasses, Robux, or units. See [Roblox Community Standards](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Standards) and [subscription guidance](https://create.roblox.com/docs/production/monetization/subscriptions).
-
-## Publish with GitHub Pages
-
-Create a public repository, add the contents of `website/` at its root (or configure Pages to publish the `website` directory from the main branch), then enable Pages in repository settings. Before launch, configure checkout and download URLs and make sure license fulfillment is available to buyers.
+GitHub Pages is enabled for `main` / root. The live site is [https://aleexxflrr-cmd.github.io/AAMacorder/](https://aleexxflrr-cmd.github.io/AAMacorder/). Checkout buttons are placeholders and remain disabled until a supported payment and fulfillment flow is configured.
